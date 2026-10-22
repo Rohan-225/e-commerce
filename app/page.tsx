@@ -3,6 +3,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
   ArrowRight,
   BookOpen,
@@ -31,6 +32,7 @@ import {
   ShoppingBasket,
   Handbag,
 } from "lucide-react";
+import { FcElectronics } from "react-icons/fc";
 
 type Category = {
   name: string;
@@ -53,7 +55,7 @@ type Product = {
 const categories: Category[] = [
   { name: "Mobiles",  icon: Smartphone, color: "#EDE9FE" },
   { name: "Fashion", icon: Handbag, color: "#FCE7F3" },
-  { name: "Electronics", image: "headphones.png", icon: Headphones, color: "#DBEAFE" },
+  { name: "Electronics", image: "headphones.png", icon: FcElectronics, color: "#DBEAFE" },
   { name: "Home & Furniture", image: "sofa.png", icon: House, color: "#D1FAE5" },
   { name: "Beauty", image: "perfume.png", color: "#FCE7F3" },
   { name: "Appliances", image: "airfryer.png", color: "#E0E7FF" },
@@ -327,8 +329,8 @@ export default function HomePage() {
                 </span>
               </div>
 
-              <button
-                onClick={() => setToast("Connect your account page here")}
+              <Link
+                href="/login"
                 className="hidden items-center gap-2 transition hover:text-[#FFD329] sm:flex"
               >
                 <UserRound size={21} />
@@ -337,7 +339,7 @@ export default function HomePage() {
                   <br />
                   <b>Account</b>
                 </span>
-              </button>
+              </Link>
 
               <button
                 onClick={() => setToast(`You have ${cart.length} item(s) in your cart`)}
@@ -495,25 +497,6 @@ export default function HomePage() {
               );
             })}
           </div>
-
-          {/* <div className="mt-5 rounded-2xl bg-gradient-to-r from-[#713BFF] to-[#FF1744] p-4 text-white shadow-lg shadow-[#713BFF]/15">
-            <div className="flex items-center justify-between gap-3">
-              <div>
-                <p className="text-[11px] font-semibold text-white/75">LIMITED TIME</p>
-                <p className="mt-1 text-sm font-extrabold">Deals you will love</p>
-              </div>
-              <Flame size={27} className="text-[#FFD329]" fill="currentColor" />
-            </div>
-            <button
-              onClick={() => {
-                setCategoriesOpen(false);
-                document.getElementById("deals")?.scrollIntoView({ behavior: "smooth" });
-              }}
-              className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-2 text-[11px] font-extrabold text-[#713BFF] transition hover:bg-[#FFD329] hover:text-[#071426]"
-            >
-              View deals <ArrowRight size={13} />
-            </button>
-          </div> */}
         </nav>
       </aside>
 
@@ -721,7 +704,7 @@ export default function HomePage() {
             {
               title: <>Fashion Fiesta<br /><span className="text-[#FF1744]">Min. 50% Off</span></>,
               subtitle: <>Trendy Styles for<br />Every Occasion</>,
-              image: "couple.png",
+              image: "fashion.png",
               bg: "linear-gradient(120deg,#FFB7DD,#FF8FC7 60%,#FF9FB0)",
               button: "bg-[#FF1744]",
               text: "text-white",
@@ -737,7 +720,7 @@ export default function HomePage() {
             {
               title: <>Beauty & Care<br />Up to 50% Off</>,
               subtitle: <>Skincare, Makeup<br />and More</>,
-              image: "perfume.png",
+              image: "beauty.png",
               bg: "linear-gradient(120deg,#FFD0E4,#FF9EC6 55%,#FF87B2)",
               button: "bg-[#FF1744]",
               text: "text-white",
@@ -920,7 +903,7 @@ export default function HomePage() {
               title: "Electronics",
               offer: "Up to 60% Off",
               subtitle: <>Laptops, Cameras,<br />Accessories & More</>,
-              image: "gadgets.png",
+              image: "landing.png",
               bg: "linear-gradient(130deg,#86D0FF,#6FA8FF 55%,#A78BFA)",
               overlay: "from-[#3D6FD8]/90",
             },
