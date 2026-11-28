@@ -163,6 +163,234 @@ body {
   );
 }
 
+@keyframes adminEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes adminChartReveal {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes adminChartLineDraw {
+  from {
+    stroke-dashoffset: 1000;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes adminAreaReveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes adminChartPoint {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes adminDonutReveal {
+  from {
+    opacity: 0;
+    stroke-dashoffset: 377;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes adminTooltipIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes adminProgressReveal {
+  from {
+    width: 0;
+  }
+  to {
+    width: var(--progress);
+  }
+}
+
+@keyframes adminListRowIn {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes adminTableRowIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes adminPinPulse {
+  0%, 100% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes adminSidebarIn {
+  from {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.admin-sidebar {
+  animation: adminSidebarIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.admin-topbar {
+  animation: adminEntrance 0.55s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.admin-entrance {
+  animation: adminEntrance 0.65s 0.16s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.admin-stagger > * {
+  animation: adminEntrance 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.admin-stagger > :nth-child(1) {
+  animation-delay: 0.22s;
+}
+
+.admin-stagger > :nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.admin-stagger > :nth-child(3) {
+  animation-delay: 0.38s;
+}
+
+.admin-stagger > :nth-child(4) {
+  animation-delay: 0.46s;
+}
+
+.admin-stagger > :nth-child(5) {
+  animation-delay: 0.54s;
+}
+
+.admin-stagger > :nth-child(6) {
+  animation-delay: 0.62s;
+}
+
+.admin-chart-line {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: adminChartLineDraw 1.35s 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.admin-chart-area,
+.admin-spark-area {
+  animation: adminAreaReveal 0.9s 0.75s ease-out both;
+}
+
+.admin-chart-point {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: adminChartPoint 0.35s 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.admin-chart-tooltip {
+  animation: adminTooltipIn 0.45s 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.admin-donut-segment {
+  transform-origin: center;
+  animation: adminDonutReveal 1.25s 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.admin-progress {
+  width: 0;
+  animation: adminProgressReveal 1s 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.admin-list-row {
+  opacity: 0;
+  animation: adminListRowIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.admin-list-row:hover {
+  transform: translateX(4px);
+}
+
+.admin-table-row {
+  opacity: 0;
+  animation: adminTableRowIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.admin-table-row:hover {
+  background: rgba(124, 58, 237, 0.055);
+  transform: translateX(2px);
+}
+
+.admin-stagger > * {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.admin-stagger > *:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(90, 70, 170, 0.12);
+}
+
+.admin-map-pin {
+  animation: adminPinPulse 2.4s ease-in-out 1.2s infinite;
+}
+
 @keyframes heroCopyIn {
   from {
     opacity: 0;

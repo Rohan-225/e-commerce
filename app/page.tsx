@@ -2,6 +2,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import type { ComponentType } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -37,7 +38,7 @@ import { FcElectronics } from "react-icons/fc";
 type Category = {
   name: string;
   image?: string;
-  icon?: typeof Smartphone;
+  icon?: ComponentType<{ className?: string }>;
   color: string;
 };
 
