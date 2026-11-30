@@ -322,7 +322,7 @@ export function SignupForm() {
                 <ArrowUpRight className="ml-0.5 inline size-3.5" />
               </Link>
             </p>
-            <p className="mt-8 text-center text-xs leading-5 text-slate-400">
+            {/* <p className="mt-8 text-center text-xs leading-5 text-slate-400">
               By creating an account, you agree to our{" "}
               <a href="#terms" className="text-slate-600 underline">
                 Terms
@@ -332,7 +332,7 @@ export function SignupForm() {
                 Privacy Policy
               </a>
               .
-            </p>
+            </p> */}
           </div>
         </section>
       </div>
