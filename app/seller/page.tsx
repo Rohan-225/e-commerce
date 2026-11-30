@@ -536,7 +536,7 @@ export default function SellerDashboardPage() {
                           <span className="ml-1 font-normal text-slate-800 dark:text-slate-300">vs last month</span>
                         </p>
                       </div>
-                      <WalletArt />
+            
                     </div>
                     <div className="mt-1 flex h-[104px] items-end justify-between gap-5 border-b border-slate-200 px-2 dark:border-white/10">
                       {WEEKS.map((w, i) => (

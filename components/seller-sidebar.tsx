@@ -36,7 +36,6 @@ const NAV: Item[] = [
   { label: "Categories", icon: Layers },
   { label: "Inventory", icon: Boxes },
   { label: "Orders", icon: PackageOpen, badge: 24 },
-  { label: "Customers", icon: UserRound },
   { label: "Reviews & Ratings", icon: Star },
   { label: "Marketing & Coupons", icon: BadgePercent },
   { label: "Earnings & Wallet", icon: Wallet },
@@ -108,26 +107,6 @@ export default function SellerSidebar({ className }: { className?: string }) {
           );
         })}
       </nav>
-
-      {/* Premium */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.5 }}
-        className="relative m-3 rounded-2xl border border-white/15 bg-gradient-to-b from-[#0b4a2e]/80 to-[#06331f]/80 p-4"
-      >
-        <div className="flex items-center gap-2 text-[16.5px] font-bold text-yellow-300">
-          <Crown className="h-6 w-6 fill-yellow-400 text-yellow-400" /> Premium Seller
-        </div>
-        <p className="mt-1.5 text-[13.5px] leading-snug text-slate-100">
-          Grow your business
-          <br />
-          with ShopKart
-        </p>
-        <Button className="mt-3 h-10 w-full rounded-lg bg-gradient-to-r from-[#10b95a] to-[#16a34a] text-[14px] font-semibold text-white shadow-[0_6px_18px_rgba(22,163,74,0.45)] hover:opacity-90">
-          Upgrade Plan <ArrowRight className="ml-1 h-4 w-4" />
-        </Button>
-      </motion.div>
     </aside>
   );
 }
